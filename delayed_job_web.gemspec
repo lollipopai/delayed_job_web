@@ -23,12 +23,12 @@ Gem::Specification.new do |gem|
     "README.markdown"
   ]
 
-  gem.add_runtime_dependency "sinatra",         [">= 1.4.4"]
+  gem.add_runtime_dependency "sinatra",         ["~> 3.2"]
   gem.add_runtime_dependency "rack-protection", [">= 1.5.5"]
   gem.add_runtime_dependency "activerecord",    ["> 3.0.0"]
   gem.add_runtime_dependency "delayed_job",     ["> 2.0.3"]
 
   gem.add_development_dependency "minitest",  ["~> 5.1"]
   gem.add_development_dependency "rack-test", ["~> 2.0"]
-  gem.add_development_dependency "rails",     ["~> 7.0"]
+  gem.add_development_dependency "rails",     ["~> 6.0"]
 end
